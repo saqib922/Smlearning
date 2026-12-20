@@ -1,0 +1,6 @@
+{
+  "name": "ClassLedger",
+  "description": "Free Coaching Institute Management System for Google Sheets and Google Apps Script with a live Student Portal, Admin Panel, exact sheet schemas, and ready-to-deploy Code.gs and Index.html.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
